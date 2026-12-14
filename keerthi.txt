@@ -1,1 +1,2 @@
 I am learning Git 
+It is my first git
